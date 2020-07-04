@@ -57,3 +57,12 @@ The condition setup box shows (and allows the editing of) the details of the cur
 
 ### Buttons
 * Save: Save changes to the condition. (Only visible once the condition type has been selected.)
+
+## Date Range
+The date range box allows a shortened time frame to be selected for statistics. When activated, only controlling sessions within the selected time frame will be counted towards the position totals.
+
+### Fields
+* Start: The start date of the time frame. Uncheck the box to count all controlling sessions between the CID's creation and the specified end date.
+* End: The end date of the time frame. Uncheck the box to count all controlling sessions between the specified start date and today.
+
+**N.B. Unchecking both the start and end checkboxes will cause all controlling sessions to be counted.**

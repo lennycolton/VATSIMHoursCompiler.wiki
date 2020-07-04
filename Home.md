@@ -1,1 +1,1 @@
-Welcome to the VATSIMHoursCompiler wiki!
+For instructions on how to use the VATSIM Hours Compiler, please see the help pages in the Sidebar.
